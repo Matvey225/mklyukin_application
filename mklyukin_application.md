@@ -89,7 +89,7 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d.%m
 
-    section 
+    section Разработка приложения
     Исследование                                    :active, 2026-12-01, 13d
     Проверка и изучение API                         :active, 2026-12-01, 13d
     Проектирование интерфейса и структуры приложения:active, 2026-12-14, 14d
